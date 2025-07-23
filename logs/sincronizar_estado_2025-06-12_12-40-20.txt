@@ -1,0 +1,5 @@
+=== SINCRONIZACIÓN COMPLETA ===
+🗓️  Fecha: 2025-06-12_12-40-20
+✔ DNIs cargados detectados: 319
+✔ Modificados en base_BAUX.csv: 0
+✔ Modificados en hoja BASE: 3

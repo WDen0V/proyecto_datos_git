@@ -1,0 +1,8 @@
+OPERADOR_ANALIA: se copiaron 400 filas (A857…A1256)
+OPERADOR_BRISA: se copiaron 400 filas (A955…A1354)
+OPERADOR_INGRID: se copiaron 400 filas (A531…A930)
+OPERADOR_JOAQUIN: se copiaron 400 filas (A472…A871)
+OPERADOR_KAREN: se copiaron 40 filas (A483…A522)
+OPERADOR_MARCOS: se copiaron 400 filas (A736…A1135)
+OPERADOR_SOFIA: se copiaron 400 filas (A953…A1352)
+OPERADOR_VALEN_GOMEZ: se copiaron 400 filas (A569…A968)

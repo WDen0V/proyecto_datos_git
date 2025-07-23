@@ -1,0 +1,4 @@
+si: 4728
+no: 2573
+
+Tipos de resultado: 2

@@ -1,0 +1,11 @@
+OPERADOR_VALEN_GOMEZ fila 2: DNI 38836743 no hallado
+OPERADOR_VALEN_GOMEZ fila 3: DNI 38956582 no hallado
+OPERADOR_VALEN_GOMEZ fila 4: DNI 39164342 no hallado
+OPERADOR_VALEN_GOMEZ fila 5: DNI 39164362 no hallado
+OPERADOR_CARMEN fila 34: DNI 21462836 no hallado
+OPERADOR_MARCOS: eliminadas 1 filas en 1 bloques
+✔ OPERADOR_MARCOS → fila 464 DNI 24101642
+OPERADOR_INGRID: eliminadas 1 filas en 1 bloques
+✔ OPERADOR_INGRID → fila 4 DNI 17740213
+OPERADOR_DIEGO fila 2: DNI 14572997 no hallado
+BASE: actualizadas 2 filas en 2 bloques

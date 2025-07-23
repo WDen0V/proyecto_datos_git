@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+import sqlite3
+
+# 1) Definimos la ruta a la DB y el DNI a buscar
+DB_PATH = "../db/datos_local.db"
+dni_a_buscar = input("Ingrese DNI a buscar: ").strip()
+
+# 2) Abrimos conexión y cursor
+conn = sqlite3.connect(DB_PATH)
+cursor = conn.cursor()
+
+# 3) Ejecutamos la consulta (suponiendo que la columna se llama 'DNI')
+cursor.execute("SELECT * FROM base_a WHERE DNI = ?", (dni_a_buscar,))
+fila = cursor.fetchone()
+
+# 4) Mostramos resultado
+if fila:
+    # fila es una tupla con todos los valores de la fila encontrada
+    print("Registro encontrado:")
+    for col, val in zip([d[0] for d in cursor.description], fila):
+        print(f"  {col}: {val}")
+else:
+    print(f"No se halló ningún registro con DNI = {dni_a_buscar}")
+
+# 5) Cerramos conexión
+conn.close()
+

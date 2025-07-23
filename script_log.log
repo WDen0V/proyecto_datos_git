@@ -1,0 +1,12 @@
+2025-07-02 13:50:03,099 - INFO - Inicio del script
+2025-07-02 13:50:03,101 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-02 13:50:03,104 - INFO - Modo de prueba activado. Usando datos de muestra.
+2025-07-02 13:50:03,130 - INFO - Datos de Google Sheets:
+  ID       B  C  D  E  F  G  H  I  J  K  L  M  N  O  P  Q  R  S
+0  1  valor1  C  D     F  G  H  I  J     L  M  N  O  P  Q  R  S
+1  2  valor2  C  D  E  F  G  H  I     K  L  M  N  O  P  Q  R  S
+2025-07-02 13:50:03,130 - INFO - Modo de prueba: no se leerán archivos Excel reales.
+2025-07-02 13:50:03,130 - INFO - No se encontraron actualizaciones necesarias.
+2025-07-02 13:50:03,130 - INFO - Fin del script
+2025-07-10 14:13:06,118 - INFO - Inicio del script
+2025-07-10 14:15:47,640 - INFO - Inicio del script

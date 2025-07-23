@@ -1,0 +1,351 @@
+=== Subida de registros a FORMSSSSS - 2025-06-11_14-59-24 ===
+
+⛔ Omitido (sin DNI): Fila 2
+⛔ Omitido (sin DNI): Fila 3
+⛔ Omitido (sin DNI): Fila 4
+⛔ Omitido (sin DNI): Fila 7
+⛔ Omitido (sin DNI): Fila 9
+⛔ Omitido (sin DNI): Fila 10
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 25152356.0
+⛔ Omitido (sin DNI): Fila 13
+⛔ Omitido (sin DNI): Fila 15
+⛔ Omitido (sin DNI): Fila 17
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14487733.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14959876.0
+⛔ Omitido (sin DNI): Fila 20
+⛔ Omitido (sin DNI): Fila 21
+⛔ Omitido (sin DNI): Fila 22
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 28753203.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 25594557.0
+⛔ Omitido (sin DNI): Fila 26
+⛔ Omitido (sin DNI): Fila 27
+⛔ Omitido (sin DNI): Fila 28
+⛔ Omitido (sin DNI): Fila 29
+⛔ Omitido (sin DNI): Fila 30
+⛔ Omitido (sin DNI): Fila 31
+⛔ Omitido (sin DNI): Fila 32
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 24565133.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 24565133.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12705632.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12705632.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16251817.0
+⛔ Omitido (sin DNI): Fila 40
+⛔ Omitido (sin DNI): Fila 41
+⛔ Omitido (sin DNI): Fila 46
+⛔ Omitido (sin DNI): Fila 47
+⛔ Omitido (sin DNI): Fila 48
+⛔ Omitido (sin DNI): Fila 49
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 4585893.0
+⛔ Omitido (sin DNI): Fila 51
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17339339.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17339339.0
+⛔ Omitido (sin DNI): Fila 54
+⛔ Omitido (sin DNI): Fila 55
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14572568.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 6723965.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22433359.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 34833525.0
+⛔ Omitido (sin DNI): Fila 113
+⛔ Omitido (sin DNI): Fila 114
+⛔ Omitido (sin DNI): Fila 115
+⛔ Omitido (sin DNI): Fila 116
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 13741908.0
+⛔ Omitido (sin DNI): Fila 292
+⛔ Omitido (sin DNI): Fila 293
+⛔ Omitido (sin DNI): Fila 294
+⛔ Omitido (sin DNI): Fila 548
+⛔ Omitido (sin DNI): Fila 698
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 92699957.0
+⛔ Omitido (sin DNI): Fila 717
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 11799956.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17201441.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12892448.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 37383983.0
+⛔ Omitido (sin DNI): Fila 786
+⛔ Omitido (sin DNI): Fila 787
+⛔ Omitido (sin DNI): Fila 788
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 26286930.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14572568.0
+⛔ Omitido (sin DNI): Fila 791
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 23549154.0
+⛔ Omitido (sin DNI): Fila 793
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 5873086.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 31786507.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 21887301.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16058320.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 92705310.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674075.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 30079116.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16204092.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16204517.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16204752.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16205335.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16205375.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16205675.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16215044.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 1164745101.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 21440113.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12014070.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 555.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17017325.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 40663501.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 10107601.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 10549402.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 1165025452.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 11156041.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 13872041.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14673052.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14018363.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12600233.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 14014417.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17017673.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17230534.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17230532.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12634204.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 10970188.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16287001.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12775059.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12719103.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12805643.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 96076809.0
+⛔ Omitido (sin DNI): Fila 1747
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 95857818.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12465101.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 21435169.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 12216102.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 96208641.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 94830366.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16930444.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16930546.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16939602.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16940551.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16940598.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16945402.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16945704.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 473147556.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16062001.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17057921.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20243598.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267740.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17271047.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17304854.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17304908.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267750.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267801.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267853.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20568133.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20568873.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20569580.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20569745.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17380442.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17392021.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17395801.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17401516.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17405200.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17424902.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17429501.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674043.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674044.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674046.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674049.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674050.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674056.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17674304.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17693032.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17703556.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17704409.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17713056.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17737904.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17738030.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17740404.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17746015.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17751033.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17784901.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17796402.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17801522.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20569955.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20572762.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20573100.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267880.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17840023.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17840113.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17850576.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17896301.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17896302.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17901178.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17901229.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17901498.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17901840.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17904825.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17904879.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17910446.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17910542.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17920306.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17950475.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17952055.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17958011.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17963035.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17977039.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17983601.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17984017.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17990389.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17998025.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17998046.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18000480.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18003258.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18004652.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18006017.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267966.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267991.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20267996.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20573689.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20574436.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585117.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585143.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18605062.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18605828.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18606004.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18607901.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18610511.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18613044.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18620178.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18625027.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18630379.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18630419.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18638605.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18649043.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18649044.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18702109.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18875503.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18892704.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18896021.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18900313.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 18903821.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19016059.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19017865.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19036284.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19046680.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19052866.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19055502.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19056260.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19056688.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19058449.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19059272.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19063704.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19066881.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 19105283.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20001055.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20002453.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16190121.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 16203188.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20273216.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20273247.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20273417.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20273446.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20273461.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20273500.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20274315378.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20276187.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20280715.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20280769.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20281522.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20281680.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20281687.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20281696.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20290123.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20341934.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20342061.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20343083.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20345439.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20345785.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20372893.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20375604923.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 203756730.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20484320.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585204.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585224.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585231.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585260.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585263.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585384.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585385.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585386.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585389.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585394.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585395.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585407.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585427.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585435.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585469.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585476.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585478.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585482.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585491.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585494.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585498.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20585898.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20589822.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20593508.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20594228.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20597116.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20597549.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20597863.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20598607.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20601016.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20601168.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20603169.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20603812.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20604541.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 2061202.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20620223.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20628022.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 20639024.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22110528.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22124302.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22130144.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22134025.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22144043.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22152504.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22156025.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22173905.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22187205.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22200023.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22200173.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22200221.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22200352.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22201000.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22201193.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22201289.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22201409.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22249055.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22249056.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22249103.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22249304.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22250401.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22250429.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22250467.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22250471.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22260307.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22269057.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22278015.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22302501.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22302732.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22303395.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22310225.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22405240.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 22406341.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17119105.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17202916.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17318011.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 17318031.0
+⛔ Omitido (sin DNI): Fila 3716
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 32636143.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 28737095.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 6546081.0
+⚠ Omitido (ya marcado como A LA ESPERA DE CARGA): DNI 95044263.0
+
+Total procesados: 3724
+ - Subidos: 0
+ - Duplicados: 0
+ - Ya marcados: 298
+ - Sin datos clave: 45

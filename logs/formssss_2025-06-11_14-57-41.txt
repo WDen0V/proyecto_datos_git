@@ -1,0 +1,649 @@
+=== Subida de registros a FORMSSSSS - 2025-06-11_14-57-41 ===
+
+⛔ Omitido (sin DNI): Fila 2
+⛔ Omitido (sin DNI): Fila 3
+⛔ Omitido (sin DNI): Fila 4
+⛔ Omitido (sin DNI): Fila 7
+⛔ Omitido (sin DNI): Fila 9
+⛔ Omitido (sin DNI): Fila 10
+⚠ No se pudo marcar en hoja BASE: DNI 25152356.0 no encontrado
+✔ Subido: DNI 25152356.0 - Apellido y Nombre: GATTO CECILIA LAURA
+⛔ Omitido (sin DNI): Fila 13
+⛔ Omitido (sin DNI): Fila 15
+⛔ Omitido (sin DNI): Fila 17
+⚠ No se pudo marcar en hoja BASE: DNI 14487733.0 no encontrado
+✔ Subido: DNI 14487733.0 - Apellido y Nombre: NESTOR ANDERETE
+⚠ No se pudo marcar en hoja BASE: DNI 14959876.0 no encontrado
+✔ Subido: DNI 14959876.0 - Apellido y Nombre: ANTONIO MARTIN LOPEZ
+⛔ Omitido (sin DNI): Fila 20
+⛔ Omitido (sin DNI): Fila 21
+⛔ Omitido (sin DNI): Fila 22
+⚠ No se pudo marcar en hoja BASE: DNI 28753203.0 no encontrado
+✔ Subido: DNI 28753203.0 - Apellido y Nombre: CASTELLCCI PABLO
+⚠ No se pudo marcar en hoja BASE: DNI 25594557.0 no encontrado
+✔ Subido: DNI 25594557.0 - Apellido y Nombre: TOMBION MARIA FERNANDA
+⛔ Omitido (sin DNI): Fila 26
+⛔ Omitido (sin DNI): Fila 27
+⛔ Omitido (sin DNI): Fila 28
+⛔ Omitido (sin DNI): Fila 29
+⛔ Omitido (sin DNI): Fila 30
+⛔ Omitido (sin DNI): Fila 31
+⛔ Omitido (sin DNI): Fila 32
+⚠ No se pudo marcar en hoja BASE: DNI 24565133.0 no encontrado
+✔ Subido: DNI 24565133.0 - Apellido y Nombre: Toledo MaximiliaNO Gabriel Facundo
+⚠ No se pudo marcar en hoja BASE: DNI 24565133.0 no encontrado
+✔ Subido: DNI 24565133.0 - Apellido y Nombre: Toledo Maximiliano Gabriel Facundo
+⚠ No se pudo marcar en hoja BASE: DNI 12705632.0 no encontrado
+✔ Subido: DNI 12705632.0 - Apellido y Nombre: Mollo Graciela
+⚠ No se pudo marcar en hoja BASE: DNI 12705632.0 no encontrado
+✔ Subido: DNI 12705632.0 - Apellido y Nombre: Mollo Graciela
+⚠ No se pudo marcar en hoja BASE: DNI 16251817.0 no encontrado
+✔ Subido: DNI 16251817.0 - Apellido y Nombre: Vazquez Rubén Edgardo
+⛔ Omitido (sin DNI): Fila 40
+⛔ Omitido (sin DNI): Fila 41
+⛔ Omitido (sin DNI): Fila 46
+⛔ Omitido (sin DNI): Fila 47
+⛔ Omitido (sin DNI): Fila 48
+⛔ Omitido (sin DNI): Fila 49
+⚠ No se pudo marcar en hoja BASE: DNI 4585893.0 no encontrado
+✔ Subido: DNI 4585893.0 - Apellido y Nombre: Ramirez Irma
+⛔ Omitido (sin DNI): Fila 51
+⚠ No se pudo marcar en hoja BASE: DNI 17339339.0 no encontrado
+✔ Subido: DNI 17339339.0 - Apellido y Nombre: RAUL DELIO
+⚠ No se pudo marcar en hoja BASE: DNI 17339339.0 no encontrado
+✔ Subido: DNI 17339339.0 - Apellido y Nombre: RAUL DELIO
+⛔ Omitido (sin DNI): Fila 54
+⛔ Omitido (sin DNI): Fila 55
+⚠ No se pudo marcar en hoja BASE: DNI 14572568.0 no encontrado
+✔ Subido: DNI 14572568.0 - Apellido y Nombre: Congno Marta
+⚠ No se pudo marcar en hoja BASE: DNI 6723965.0 no encontrado
+✔ Subido: DNI 6723965.0 - Apellido y Nombre: Castaño Antonia
+⚠ No se pudo marcar en hoja BASE: DNI 22433359.0 no encontrado
+✔ Subido: DNI 22433359.0 - Apellido y Nombre: PEREZ SANDRA
+⚠ No se pudo marcar en hoja BASE: DNI 34833525.0 no encontrado
+✔ Subido: DNI 34833525.0 - Apellido y Nombre: ROUSENAAL JONATHAN
+⛔ Omitido (sin DNI): Fila 113
+⛔ Omitido (sin DNI): Fila 114
+⛔ Omitido (sin DNI): Fila 115
+⛔ Omitido (sin DNI): Fila 116
+⚠ No se pudo marcar en hoja BASE: DNI 13741908.0 no encontrado
+✔ Subido: DNI 13741908.0 - Apellido y Nombre: SANTOS SILVIA
+⛔ Omitido (sin DNI): Fila 292
+⛔ Omitido (sin DNI): Fila 293
+⛔ Omitido (sin DNI): Fila 294
+⛔ Omitido (sin DNI): Fila 548
+⛔ Omitido (sin DNI): Fila 698
+⚠ No se pudo marcar en hoja BASE: DNI 92699957.0 no encontrado
+✔ Subido: DNI 92699957.0 - Apellido y Nombre: ANABEL JUREZ SARAVIA
+⛔ Omitido (sin DNI): Fila 717
+⚠ No se pudo marcar en hoja BASE: DNI 11799956.0 no encontrado
+✔ Subido: DNI 11799956.0 - Apellido y Nombre: Fuentes Fernando Hugo
+⚠ No se pudo marcar en hoja BASE: DNI 17201441.0 no encontrado
+✔ Subido: DNI 17201441.0 - Apellido y Nombre: Britte Victoria
+⚠ No se pudo marcar en hoja BASE: DNI 12892448.0 no encontrado
+✔ Subido: DNI 12892448.0 - Apellido y Nombre: CALDERON LAURA INES
+⚠ No se pudo marcar en hoja BASE: DNI 37383983.0 no encontrado
+✔ Subido: DNI 37383983.0 - Apellido y Nombre: Anibal Moreyra
+⛔ Omitido (sin DNI): Fila 786
+⛔ Omitido (sin DNI): Fila 787
+⛔ Omitido (sin DNI): Fila 788
+⚠ No se pudo marcar en hoja BASE: DNI 26286930.0 no encontrado
+✔ Subido: DNI 26286930.0 - Apellido y Nombre: ASUS MARTIN
+⚠ No se pudo marcar en hoja BASE: DNI 14572568.0 no encontrado
+✔ Subido: DNI 14572568.0 - Apellido y Nombre: COGNO MARTA
+⛔ Omitido (sin DNI): Fila 791
+⚠ No se pudo marcar en hoja BASE: DNI 23549154.0 no encontrado
+✔ Subido: DNI 23549154.0 - Apellido y Nombre: BLEHM VERONICA
+⛔ Omitido (sin DNI): Fila 793
+⚠ No se pudo marcar en hoja BASE: DNI 5873086.0 no encontrado
+✔ Subido: DNI 5873086.0 - Apellido y Nombre: RODOLFO NIDERHAUS
+⚠ No se pudo marcar en hoja BASE: DNI 31786507.0 no encontrado
+✔ Subido: DNI 31786507.0 - Apellido y Nombre: Gladys Almiron
+⚠ No se pudo marcar en hoja BASE: DNI 21887301.0 no encontrado
+✔ Subido: DNI 21887301.0 - Apellido y Nombre: Nelson Javier Olazar
+⚠ No se pudo marcar en hoja BASE: DNI 16058320.0 no encontrado
+✔ Subido: DNI 16058320.0 - Apellido y Nombre: Juan Carlos Grimalt
+⚠ No se pudo marcar en hoja BASE: DNI 92705310.0 no encontrado
+✔ Subido: DNI 92705310.0 - Apellido y Nombre: Leoncia Estigarribia
+⚠ No se pudo marcar en hoja BASE: DNI 17674075.0 no encontrado
+✔ Subido: DNI 17674075.0 - Apellido y Nombre: Ramon Orlando Espinosa
+⚠ No se pudo marcar en hoja BASE: DNI 30079116.0 no encontrado
+✔ Subido: DNI 30079116.0 - Apellido y Nombre: Noelia Samanta Andreassi
+⚠ No se pudo marcar en hoja BASE: DNI 16204092.0 no encontrado
+✔ Subido: DNI 16204092.0 - Apellido y Nombre: Angel Rafael Faillace
+⚠ No se pudo marcar en hoja BASE: DNI 16204517.0 no encontrado
+✔ Subido: DNI 16204517.0 - Apellido y Nombre: Lilian Biotti
+⚠ No se pudo marcar en hoja BASE: DNI 16204752.0 no encontrado
+✔ Subido: DNI 16204752.0 - Apellido y Nombre: Jose Alberto Reisenauer
+⚠ No se pudo marcar en hoja BASE: DNI 16205335.0 no encontrado
+✔ Subido: DNI 16205335.0 - Apellido y Nombre: Patricia Rouquette 2
+⚠ No se pudo marcar en hoja BASE: DNI 16205375.0 no encontrado
+✔ Subido: DNI 16205375.0 - Apellido y Nombre: Juan Suarez
+⚠ No se pudo marcar en hoja BASE: DNI 16205675.0 no encontrado
+✔ Subido: DNI 16205675.0 - Apellido y Nombre: Fausta Bogado
+⚠ No se pudo marcar en hoja BASE: DNI 16215044.0 no encontrado
+✔ Subido: DNI 16215044.0 - Apellido y Nombre: Adolfo De Armas
+⚠ No se pudo marcar en hoja BASE: DNI 1164745101.0 no encontrado
+✔ Subido: DNI 1164745101.0 - Apellido y Nombre: Valeria
+⚠ No se pudo marcar en hoja BASE: DNI 21440113.0 no encontrado
+✔ Subido: DNI 21440113.0 - Apellido y Nombre: maria eugenia chichizola
+⚠ No se pudo marcar en hoja BASE: DNI 12014070.0 no encontrado
+✔ Subido: DNI 12014070.0 - Apellido y Nombre: Reina Carabajal
+⚠ No se pudo marcar en hoja BASE: DNI 555.0 no encontrado
+✔ Subido: DNI 555.0 - Apellido y Nombre: Rodrigo
+⚠ No se pudo marcar en hoja BASE: DNI 17017325.0 no encontrado
+✔ Subido: DNI 17017325.0 - Apellido y Nombre: Jorge Espindola
+⚠ No se pudo marcar en hoja BASE: DNI 40663501.0 no encontrado
+✔ Subido: DNI 40663501.0 - Apellido y Nombre: Lucas Manuel Velasquez
+⚠ No se pudo marcar en hoja BASE: DNI 10107601.0 no encontrado
+✔ Subido: DNI 10107601.0 - Apellido y Nombre: NOra Fernanda Abratte
+⚠ No se pudo marcar en hoja BASE: DNI 10549402.0 no encontrado
+✔ Subido: DNI 10549402.0 - Apellido y Nombre: Maria isabel Aubone
+⚠ No se pudo marcar en hoja BASE: DNI 1165025452.0 no encontrado
+✔ Subido: DNI 1165025452.0 - Apellido y Nombre: Valentina Fernandez
+⚠ No se pudo marcar en hoja BASE: DNI 11156041.0 no encontrado
+✔ Subido: DNI 11156041.0 - Apellido y Nombre: jorge rigla
+⚠ No se pudo marcar en hoja BASE: DNI 13872041.0 no encontrado
+✔ Subido: DNI 13872041.0 - Apellido y Nombre: lidia maidana
+⚠ No se pudo marcar en hoja BASE: DNI 14673052.0 no encontrado
+✔ Subido: DNI 14673052.0 - Apellido y Nombre: oscar celso perez
+⚠ No se pudo marcar en hoja BASE: DNI 14018363.0 no encontrado
+✔ Subido: DNI 14018363.0 - Apellido y Nombre: Hugo Cruz Vera
+⚠ No se pudo marcar en hoja BASE: DNI 12600233.0 no encontrado
+✔ Subido: DNI 12600233.0 - Apellido y Nombre: Roberto Oscar Villa
+⚠ No se pudo marcar en hoja BASE: DNI 14014417.0 no encontrado
+✔ Subido: DNI 14014417.0 - Apellido y Nombre: victoria canale
+⚠ No se pudo marcar en hoja BASE: DNI 17017673.0 no encontrado
+✔ Subido: DNI 17017673.0 - Apellido y Nombre: Mirta Seip
+⚠ No se pudo marcar en hoja BASE: DNI 17230534.0 no encontrado
+✔ Subido: DNI 17230534.0 - Apellido y Nombre: Nancy Liliana Blazich
+⚠ No se pudo marcar en hoja BASE: DNI 17230532.0 no encontrado
+✔ Subido: DNI 17230532.0 - Apellido y Nombre: Marcela Mabel Beato
+⚠ No se pudo marcar en hoja BASE: DNI 12634204.0 no encontrado
+✔ Subido: DNI 12634204.0 - Apellido y Nombre: Anibal Escudero
+⚠ No se pudo marcar en hoja BASE: DNI 10970188.0 no encontrado
+✔ Subido: DNI 10970188.0 - Apellido y Nombre: Raul Ignacio
+⚠ No se pudo marcar en hoja BASE: DNI 16287001.0 no encontrado
+✔ Subido: DNI 16287001.0 - Apellido y Nombre: Oscar Quevedo
+⚠ No se pudo marcar en hoja BASE: DNI 12775059.0 no encontrado
+✔ Subido: DNI 12775059.0 - Apellido y Nombre: Jose Luis Rodrigues Dos Santos
+⚠ No se pudo marcar en hoja BASE: DNI 12719103.0 no encontrado
+✔ Subido: DNI 12719103.0 - Apellido y Nombre: Nicolas Rocha
+⚠ No se pudo marcar en hoja BASE: DNI 12805643.0 no encontrado
+✔ Subido: DNI 12805643.0 - Apellido y Nombre: Patricia Angii
+⚠ No se pudo marcar en hoja BASE: DNI 96076809.0 no encontrado
+✔ Subido: DNI 96076809.0 - Apellido y Nombre: Zambrano Josephine
+⛔ Omitido (sin DNI): Fila 1747
+⚠ No se pudo marcar en hoja BASE: DNI 95857818.0 no encontrado
+✔ Subido: DNI 95857818.0 - Apellido y Nombre: Miriam Teresa Maldonado Barrios
+⚠ No se pudo marcar en hoja BASE: DNI 12465101.0 no encontrado
+✔ Subido: DNI 12465101.0 - Apellido y Nombre: Clara Castillo
+⚠ No se pudo marcar en hoja BASE: DNI 21435169.0 no encontrado
+✔ Subido: DNI 21435169.0 - Apellido y Nombre: Vargas Carmen
+⚠ No se pudo marcar en hoja BASE: DNI 12216102.0 no encontrado
+✔ Subido: DNI 12216102.0 - Apellido y Nombre: Rosalina Olga Brest
+⚠ No se pudo marcar en hoja BASE: DNI 96208641.0 no encontrado
+✔ Subido: DNI 96208641.0 - Apellido y Nombre: Julián Sierra
+⚠ No se pudo marcar en hoja BASE: DNI 94830366.0 no encontrado
+✔ Subido: DNI 94830366.0 - Apellido y Nombre: Candida Vera
+⚠ No se pudo marcar en hoja BASE: DNI 16930444.0 no encontrado
+✔ Subido: DNI 16930444.0 - Apellido y Nombre: Miguel Angel Salvatierra
+⚠ No se pudo marcar en hoja BASE: DNI 16930546.0 no encontrado
+✔ Subido: DNI 16930546.0 - Apellido y Nombre: Daniel Alberto Isac
+⚠ No se pudo marcar en hoja BASE: DNI 16939602.0 no encontrado
+✔ Subido: DNI 16939602.0 - Apellido y Nombre: Hernan Ladeuix
+⚠ No se pudo marcar en hoja BASE: DNI 16940551.0 no encontrado
+✔ Subido: DNI 16940551.0 - Apellido y Nombre: Roxana Reilly
+⚠ No se pudo marcar en hoja BASE: DNI 16940598.0 no encontrado
+✔ Subido: DNI 16940598.0 - Apellido y Nombre: Adriana Perez Anaclerio
+⚠ No se pudo marcar en hoja BASE: DNI 16945402.0 no encontrado
+✔ Subido: DNI 16945402.0 - Apellido y Nombre: Roberto Retamoso
+⚠ No se pudo marcar en hoja BASE: DNI 16945704.0 no encontrado
+✔ Subido: DNI 16945704.0 - Apellido y Nombre: Ricardo Raul Benitez
+⚠ No se pudo marcar en hoja BASE: DNI 473147556.0 no encontrado
+✔ Subido: DNI 473147556.0 - Apellido y Nombre: Julieta Matulich
+⚠ No se pudo marcar en hoja BASE: DNI 16062001.0 no encontrado
+✔ Subido: DNI 16062001.0 - Apellido y Nombre: Laura Ines Tavolai
+⚠ No se pudo marcar en hoja BASE: DNI 17057921.0 no encontrado
+✔ Subido: DNI 17057921.0 - Apellido y Nombre: Marcelo Enrique Navarro
+⚠ No se pudo marcar en hoja BASE: DNI 20243598.0 no encontrado
+✔ Subido: DNI 20243598.0 - Apellido y Nombre: Graciela Viviana Mattos
+⚠ No se pudo marcar en hoja BASE: DNI 20267740.0 no encontrado
+✔ Subido: DNI 20267740.0 - Apellido y Nombre: Andrea Marcato
+⚠ No se pudo marcar en hoja BASE: DNI 17271047.0 no encontrado
+✔ Subido: DNI 17271047.0 - Apellido y Nombre: Teofilo Jorge Malina
+⚠ No se pudo marcar en hoja BASE: DNI 17304854.0 no encontrado
+✔ Subido: DNI 17304854.0 - Apellido y Nombre: Claudio Alejandro Condo
+⚠ No se pudo marcar en hoja BASE: DNI 17304908.0 no encontrado
+✔ Subido: DNI 17304908.0 - Apellido y Nombre: Daniel Leonardo Urraco
+⚠ No se pudo marcar en hoja BASE: DNI 20267750.0 no encontrado
+✔ Subido: DNI 20267750.0 - Apellido y Nombre: Sergio Borsalino
+⚠ No se pudo marcar en hoja BASE: DNI 20267801.0 no encontrado
+✔ Subido: DNI 20267801.0 - Apellido y Nombre: Sergio Farias
+⚠ No se pudo marcar en hoja BASE: DNI 20267853.0 no encontrado
+✔ Subido: DNI 20267853.0 - Apellido y Nombre: Daniela Marcela Perez
+⚠ No se pudo marcar en hoja BASE: DNI 20568133.0 no encontrado
+✔ Subido: DNI 20568133.0 - Apellido y Nombre: Paola Manso
+⚠ No se pudo marcar en hoja BASE: DNI 20568873.0 no encontrado
+✔ Subido: DNI 20568873.0 - Apellido y Nombre: Adriana Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 20569580.0 no encontrado
+✔ Subido: DNI 20569580.0 - Apellido y Nombre: Sandra Gabriela Leiva
+⚠ No se pudo marcar en hoja BASE: DNI 20569745.0 no encontrado
+✔ Subido: DNI 20569745.0 - Apellido y Nombre: Lucio Jose Saldana
+⚠ No se pudo marcar en hoja BASE: DNI 17380442.0 no encontrado
+✔ Subido: DNI 17380442.0 - Apellido y Nombre: Alejandro Gabriel Mar
+⚠ No se pudo marcar en hoja BASE: DNI 17392021.0 no encontrado
+✔ Subido: DNI 17392021.0 - Apellido y Nombre: Andrea Panizza
+⚠ No se pudo marcar en hoja BASE: DNI 17395801.0 no encontrado
+✔ Subido: DNI 17395801.0 - Apellido y Nombre: Gracimiano Torres
+⚠ No se pudo marcar en hoja BASE: DNI 17401516.0 no encontrado
+✔ Subido: DNI 17401516.0 - Apellido y Nombre: Miriam Strancar
+⚠ No se pudo marcar en hoja BASE: DNI 17405200.0 no encontrado
+✔ Subido: DNI 17405200.0 - Apellido y Nombre: Alfonso Lopez Robredo
+⚠ No se pudo marcar en hoja BASE: DNI 17424902.0 no encontrado
+✔ Subido: DNI 17424902.0 - Apellido y Nombre: Marcela Eyherabarren
+⚠ No se pudo marcar en hoja BASE: DNI 17429501.0 no encontrado
+✔ Subido: DNI 17429501.0 - Apellido y Nombre: Ariel Hernan Itkin
+⚠ No se pudo marcar en hoja BASE: DNI 17674043.0 no encontrado
+✔ Subido: DNI 17674043.0 - Apellido y Nombre: Marcela Noemi Silva
+⚠ No se pudo marcar en hoja BASE: DNI 17674044.0 no encontrado
+✔ Subido: DNI 17674044.0 - Apellido y Nombre: Antonio Raul Morales
+⚠ No se pudo marcar en hoja BASE: DNI 17674046.0 no encontrado
+✔ Subido: DNI 17674046.0 - Apellido y Nombre: Pablo Gumpp
+⚠ No se pudo marcar en hoja BASE: DNI 17674049.0 no encontrado
+✔ Subido: DNI 17674049.0 - Apellido y Nombre: Carmen Cardena
+⚠ No se pudo marcar en hoja BASE: DNI 17674050.0 no encontrado
+✔ Subido: DNI 17674050.0 - Apellido y Nombre: Hector Dario Larregina
+⚠ No se pudo marcar en hoja BASE: DNI 17674056.0 no encontrado
+✔ Subido: DNI 17674056.0 - Apellido y Nombre: Alejandro Daniel Casal
+⚠ No se pudo marcar en hoja BASE: DNI 17674304.0 no encontrado
+✔ Subido: DNI 17674304.0 - Apellido y Nombre: Nora Ines Zanotti
+⚠ No se pudo marcar en hoja BASE: DNI 17693032.0 no encontrado
+✔ Subido: DNI 17693032.0 - Apellido y Nombre: Ricardo Ramon Abrego
+⚠ No se pudo marcar en hoja BASE: DNI 17703556.0 no encontrado
+✔ Subido: DNI 17703556.0 - Apellido y Nombre: Claudia Marina Blanco
+⚠ No se pudo marcar en hoja BASE: DNI 17704409.0 no encontrado
+✔ Subido: DNI 17704409.0 - Apellido y Nombre: Javier Gustavo Diaz
+⚠ No se pudo marcar en hoja BASE: DNI 17713056.0 no encontrado
+✔ Subido: DNI 17713056.0 - Apellido y Nombre: Norma Barrientos
+⚠ No se pudo marcar en hoja BASE: DNI 17737904.0 no encontrado
+✔ Subido: DNI 17737904.0 - Apellido y Nombre: Mirta Susana Brizuela
+⚠ No se pudo marcar en hoja BASE: DNI 17738030.0 no encontrado
+✔ Subido: DNI 17738030.0 - Apellido y Nombre: Gustavo Carlos Volante
+⚠ No se pudo marcar en hoja BASE: DNI 17740404.0 no encontrado
+✔ Subido: DNI 17740404.0 - Apellido y Nombre: Marcela Cattaneo
+⚠ No se pudo marcar en hoja BASE: DNI 17746015.0 no encontrado
+✔ Subido: DNI 17746015.0 - Apellido y Nombre: Walter Ricardo Gomez
+⚠ No se pudo marcar en hoja BASE: DNI 17751033.0 no encontrado
+✔ Subido: DNI 17751033.0 - Apellido y Nombre: Marcelino Alberto Piedrabuena
+⚠ No se pudo marcar en hoja BASE: DNI 17784901.0 no encontrado
+✔ Subido: DNI 17784901.0 - Apellido y Nombre: Leandro Cuchi
+⚠ No se pudo marcar en hoja BASE: DNI 17796402.0 no encontrado
+✔ Subido: DNI 17796402.0 - Apellido y Nombre: Marisa Rubianes
+⚠ No se pudo marcar en hoja BASE: DNI 17801522.0 no encontrado
+✔ Subido: DNI 17801522.0 - Apellido y Nombre: Hector Fabian Pardo
+⚠ No se pudo marcar en hoja BASE: DNI 20569955.0 no encontrado
+✔ Subido: DNI 20569955.0 - Apellido y Nombre: Silvana Timo
+⚠ No se pudo marcar en hoja BASE: DNI 20572762.0 no encontrado
+✔ Subido: DNI 20572762.0 - Apellido y Nombre: Anibal Eduardo Grosse
+⚠ No se pudo marcar en hoja BASE: DNI 20573100.0 no encontrado
+✔ Subido: DNI 20573100.0 - Apellido y Nombre: Diego Ferrisi
+⚠ No se pudo marcar en hoja BASE: DNI 20267880.0 no encontrado
+✔ Subido: DNI 20267880.0 - Apellido y Nombre: Liliana Alejandra Baldassi
+⚠ No se pudo marcar en hoja BASE: DNI 17840023.0 no encontrado
+✔ Subido: DNI 17840023.0 - Apellido y Nombre: Stella Gomez
+⚠ No se pudo marcar en hoja BASE: DNI 17840113.0 no encontrado
+✔ Subido: DNI 17840113.0 - Apellido y Nombre: Alejandro Norberto Langer
+⚠ No se pudo marcar en hoja BASE: DNI 17850576.0 no encontrado
+✔ Subido: DNI 17850576.0 - Apellido y Nombre: Oscar Manfredi
+⚠ No se pudo marcar en hoja BASE: DNI 17896301.0 no encontrado
+✔ Subido: DNI 17896301.0 - Apellido y Nombre: Jose Daniel Marraffini
+⚠ No se pudo marcar en hoja BASE: DNI 17896302.0 no encontrado
+✔ Subido: DNI 17896302.0 - Apellido y Nombre: Luis Alejandro Campos
+⚠ No se pudo marcar en hoja BASE: DNI 17901178.0 no encontrado
+✔ Subido: DNI 17901178.0 - Apellido y Nombre: Silvina Andreu
+⚠ No se pudo marcar en hoja BASE: DNI 17901229.0 no encontrado
+✔ Subido: DNI 17901229.0 - Apellido y Nombre: Pablo Moya
+⚠ No se pudo marcar en hoja BASE: DNI 17901498.0 no encontrado
+✔ Subido: DNI 17901498.0 - Apellido y Nombre: Claudio Benitez
+⚠ No se pudo marcar en hoja BASE: DNI 17901840.0 no encontrado
+✔ Subido: DNI 17901840.0 - Apellido y Nombre: Maria Fernanda Boehden
+⚠ No se pudo marcar en hoja BASE: DNI 17904825.0 no encontrado
+✔ Subido: DNI 17904825.0 - Apellido y Nombre: Ramon Rodolfo Soraire
+⚠ No se pudo marcar en hoja BASE: DNI 17904879.0 no encontrado
+✔ Subido: DNI 17904879.0 - Apellido y Nombre: Mariela Ruiz Diaz
+⚠ No se pudo marcar en hoja BASE: DNI 17910446.0 no encontrado
+✔ Subido: DNI 17910446.0 - Apellido y Nombre: Lilia Sanchez
+⚠ No se pudo marcar en hoja BASE: DNI 17910542.0 no encontrado
+✔ Subido: DNI 17910542.0 - Apellido y Nombre: Marta Beatriz Urig
+⚠ No se pudo marcar en hoja BASE: DNI 17920306.0 no encontrado
+✔ Subido: DNI 17920306.0 - Apellido y Nombre: Maria Gabriela Chahaer
+⚠ No se pudo marcar en hoja BASE: DNI 17950475.0 no encontrado
+✔ Subido: DNI 17950475.0 - Apellido y Nombre: Arnaldo Rojas
+⚠ No se pudo marcar en hoja BASE: DNI 17952055.0 no encontrado
+✔ Subido: DNI 17952055.0 - Apellido y Nombre: Marisa Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 17958011.0 no encontrado
+✔ Subido: DNI 17958011.0 - Apellido y Nombre: Maria Vega
+⚠ No se pudo marcar en hoja BASE: DNI 17963035.0 no encontrado
+✔ Subido: DNI 17963035.0 - Apellido y Nombre: Jose Luis Affranchino
+⚠ No se pudo marcar en hoja BASE: DNI 17977039.0 no encontrado
+✔ Subido: DNI 17977039.0 - Apellido y Nombre: Hugo Alberto Coria
+⚠ No se pudo marcar en hoja BASE: DNI 17983601.0 no encontrado
+✔ Subido: DNI 17983601.0 - Apellido y Nombre: Edgardo Garcia
+⚠ No se pudo marcar en hoja BASE: DNI 17984017.0 no encontrado
+✔ Subido: DNI 17984017.0 - Apellido y Nombre: Leonardo Cesar D'Amico
+⚠ No se pudo marcar en hoja BASE: DNI 17990389.0 no encontrado
+✔ Subido: DNI 17990389.0 - Apellido y Nombre: Amalia Ruiz
+⚠ No se pudo marcar en hoja BASE: DNI 17998025.0 no encontrado
+✔ Subido: DNI 17998025.0 - Apellido y Nombre: Maria Del Carmen Sanchez
+⚠ No se pudo marcar en hoja BASE: DNI 17998046.0 no encontrado
+✔ Subido: DNI 17998046.0 - Apellido y Nombre: Ana Esther Chavez
+⚠ No se pudo marcar en hoja BASE: DNI 18000480.0 no encontrado
+✔ Subido: DNI 18000480.0 - Apellido y Nombre: Lucia Monzon
+⚠ No se pudo marcar en hoja BASE: DNI 18003258.0 no encontrado
+✔ Subido: DNI 18003258.0 - Apellido y Nombre: Marcela Yolanda Campos
+⚠ No se pudo marcar en hoja BASE: DNI 18004652.0 no encontrado
+✔ Subido: DNI 18004652.0 - Apellido y Nombre: Claudio Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 18006017.0 no encontrado
+✔ Subido: DNI 18006017.0 - Apellido y Nombre: Omar Esteban Suarez
+⚠ No se pudo marcar en hoja BASE: DNI 20267966.0 no encontrado
+✔ Subido: DNI 20267966.0 - Apellido y Nombre: Jose Barrios
+⚠ No se pudo marcar en hoja BASE: DNI 20267991.0 no encontrado
+✔ Subido: DNI 20267991.0 - Apellido y Nombre: Mauricio Roberto Alva
+⚠ No se pudo marcar en hoja BASE: DNI 20267996.0 no encontrado
+✔ Subido: DNI 20267996.0 - Apellido y Nombre: Carlos Alejandro Rjauscher
+⚠ No se pudo marcar en hoja BASE: DNI 20573689.0 no encontrado
+✔ Subido: DNI 20573689.0 - Apellido y Nombre: Pablo Julio Dubarry
+⚠ No se pudo marcar en hoja BASE: DNI 20574436.0 no encontrado
+✔ Subido: DNI 20574436.0 - Apellido y Nombre: Monica Muccillo
+⚠ No se pudo marcar en hoja BASE: DNI 20585117.0 no encontrado
+✔ Subido: DNI 20585117.0 - Apellido y Nombre: Daniel Luis Gabellone
+⚠ No se pudo marcar en hoja BASE: DNI 20585143.0 no encontrado
+✔ Subido: DNI 20585143.0 - Apellido y Nombre: Noemi Virginia Jimenez
+⚠ No se pudo marcar en hoja BASE: DNI 18605062.0 no encontrado
+✔ Subido: DNI 18605062.0 - Apellido y Nombre: Marcela Fabiana Pizzi
+⚠ No se pudo marcar en hoja BASE: DNI 18605828.0 no encontrado
+✔ Subido: DNI 18605828.0 - Apellido y Nombre: Cristina Alvarez Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 18606004.0 no encontrado
+✔ Subido: DNI 18606004.0 - Apellido y Nombre: Susana Fernandez
+⚠ No se pudo marcar en hoja BASE: DNI 18607901.0 no encontrado
+✔ Subido: DNI 18607901.0 - Apellido y Nombre: Victor Leon
+⚠ No se pudo marcar en hoja BASE: DNI 18610511.0 no encontrado
+✔ Subido: DNI 18610511.0 - Apellido y Nombre: Pablo Oscar Aguirre
+⚠ No se pudo marcar en hoja BASE: DNI 18613044.0 no encontrado
+✔ Subido: DNI 18613044.0 - Apellido y Nombre: Julia Esther Benitez Maciel
+⚠ No se pudo marcar en hoja BASE: DNI 18620178.0 no encontrado
+✔ Subido: DNI 18620178.0 - Apellido y Nombre: Omar Bernardo Martinez
+⚠ No se pudo marcar en hoja BASE: DNI 18625027.0 no encontrado
+✔ Subido: DNI 18625027.0 - Apellido y Nombre: Marcelo Javier Celeste
+⚠ No se pudo marcar en hoja BASE: DNI 18630379.0 no encontrado
+✔ Subido: DNI 18630379.0 - Apellido y Nombre: Jose Luis Maiz
+⚠ No se pudo marcar en hoja BASE: DNI 18630419.0 no encontrado
+✔ Subido: DNI 18630419.0 - Apellido y Nombre: Marcelo Vieytes
+⚠ No se pudo marcar en hoja BASE: DNI 18638605.0 no encontrado
+✔ Subido: DNI 18638605.0 - Apellido y Nombre: Ruben Gustavo Rastelli
+⚠ No se pudo marcar en hoja BASE: DNI 18649043.0 no encontrado
+✔ Subido: DNI 18649043.0 - Apellido y Nombre: Miriam Gabriela Tesei
+⚠ No se pudo marcar en hoja BASE: DNI 18649044.0 no encontrado
+✔ Subido: DNI 18649044.0 - Apellido y Nombre: Angel Roque Suarez
+⚠ No se pudo marcar en hoja BASE: DNI 18702109.0 no encontrado
+✔ Subido: DNI 18702109.0 - Apellido y Nombre: Gabriel Angel Serapio
+⚠ No se pudo marcar en hoja BASE: DNI 18875503.0 no encontrado
+✔ Subido: DNI 18875503.0 - Apellido y Nombre: Gloria Maria Rojas Carbajal
+⚠ No se pudo marcar en hoja BASE: DNI 18892704.0 no encontrado
+✔ Subido: DNI 18892704.0 - Apellido y Nombre: Patricio Emanuel Gonzalez
+⚠ No se pudo marcar en hoja BASE: DNI 18896021.0 no encontrado
+✔ Subido: DNI 18896021.0 - Apellido y Nombre: Patricio Salas
+⚠ No se pudo marcar en hoja BASE: DNI 18900313.0 no encontrado
+✔ Subido: DNI 18900313.0 - Apellido y Nombre: Janet Silva
+⚠ No se pudo marcar en hoja BASE: DNI 18903821.0 no encontrado
+✔ Subido: DNI 18903821.0 - Apellido y Nombre: Natalia Yakimchuk
+⚠ No se pudo marcar en hoja BASE: DNI 19016059.0 no encontrado
+✔ Subido: DNI 19016059.0 - Apellido y Nombre: Marian Merip
+⚠ No se pudo marcar en hoja BASE: DNI 19017865.0 no encontrado
+✔ Subido: DNI 19017865.0 - Apellido y Nombre: Daiana Ruggeri
+⚠ No se pudo marcar en hoja BASE: DNI 19036284.0 no encontrado
+✔ Subido: DNI 19036284.0 - Apellido y Nombre: Claudia Mabel Acuna
+⚠ No se pudo marcar en hoja BASE: DNI 19046680.0 no encontrado
+✔ Subido: DNI 19046680.0 - Apellido y Nombre: Leandro Andres Segovia
+⚠ No se pudo marcar en hoja BASE: DNI 19052866.0 no encontrado
+✔ Subido: DNI 19052866.0 - Apellido y Nombre: Cristian Hernandez6
+⚠ No se pudo marcar en hoja BASE: DNI 19055502.0 no encontrado
+✔ Subido: DNI 19055502.0 - Apellido y Nombre: Andrea Ledesma
+⚠ No se pudo marcar en hoja BASE: DNI 19056260.0 no encontrado
+✔ Subido: DNI 19056260.0 - Apellido y Nombre: Lukas Farias
+⚠ No se pudo marcar en hoja BASE: DNI 19056688.0 no encontrado
+✔ Subido: DNI 19056688.0 - Apellido y Nombre: Cirila Carrillo
+⚠ No se pudo marcar en hoja BASE: DNI 19058449.0 no encontrado
+✔ Subido: DNI 19058449.0 - Apellido y Nombre: Erick Davis Prado Flores
+⚠ No se pudo marcar en hoja BASE: DNI 19059272.0 no encontrado
+✔ Subido: DNI 19059272.0 - Apellido y Nombre: Juan Carlos Davila Avendano
+⚠ No se pudo marcar en hoja BASE: DNI 19063704.0 no encontrado
+✔ Subido: DNI 19063704.0 - Apellido y Nombre: Giovanna Pagano E Silva
+⚠ No se pudo marcar en hoja BASE: DNI 19066881.0 no encontrado
+✔ Subido: DNI 19066881.0 - Apellido y Nombre: Jose Boza
+⚠ No se pudo marcar en hoja BASE: DNI 19105283.0 no encontrado
+✔ Subido: DNI 19105283.0 - Apellido y Nombre: Mercedes Nilda Ramos Mamani
+⚠ No se pudo marcar en hoja BASE: DNI 20001055.0 no encontrado
+✔ Subido: DNI 20001055.0 - Apellido y Nombre: Elizabeth Cinthia Marquez
+⚠ No se pudo marcar en hoja BASE: DNI 20002453.0 no encontrado
+✔ Subido: DNI 20002453.0 - Apellido y Nombre: Yamila Yappert
+⚠ No se pudo marcar en hoja BASE: DNI 16190121.0 no encontrado
+✔ Subido: DNI 16190121.0 - Apellido y Nombre: Ana Belen Pencieri
+⚠ No se pudo marcar en hoja BASE: DNI 16203188.0 no encontrado
+✔ Subido: DNI 16203188.0 - Apellido y Nombre: Juan Ramon Sanchez
+⚠ No se pudo marcar en hoja BASE: DNI 20273216.0 no encontrado
+✔ Subido: DNI 20273216.0 - Apellido y Nombre: Carlos Alberto Giordano
+⚠ No se pudo marcar en hoja BASE: DNI 20273247.0 no encontrado
+✔ Subido: DNI 20273247.0 - Apellido y Nombre: Ferrero Pedro Ricardo
+⚠ No se pudo marcar en hoja BASE: DNI 20273417.0 no encontrado
+✔ Subido: DNI 20273417.0 - Apellido y Nombre: Patricia Alejandra Pannunzio
+⚠ No se pudo marcar en hoja BASE: DNI 20273446.0 no encontrado
+✔ Subido: DNI 20273446.0 - Apellido y Nombre: Gustavo Sunes
+⚠ No se pudo marcar en hoja BASE: DNI 20273461.0 no encontrado
+✔ Subido: DNI 20273461.0 - Apellido y Nombre: Alejandro Zerbini
+⚠ No se pudo marcar en hoja BASE: DNI 20273500.0 no encontrado
+✔ Subido: DNI 20273500.0 - Apellido y Nombre: Marcela Alejandra Cenci
+⚠ No se pudo marcar en hoja BASE: DNI 20274315378.0 no encontrado
+✔ Subido: DNI 20274315378.0 - Apellido y Nombre: Pedro Chamorro
+⚠ No se pudo marcar en hoja BASE: DNI 20276187.0 no encontrado
+✔ Subido: DNI 20276187.0 - Apellido y Nombre: Jorge Luis Mojica
+⚠ No se pudo marcar en hoja BASE: DNI 20280715.0 no encontrado
+✔ Subido: DNI 20280715.0 - Apellido y Nombre: Emilio Cardozo
+⚠ No se pudo marcar en hoja BASE: DNI 20280769.0 no encontrado
+✔ Subido: DNI 20280769.0 - Apellido y Nombre: Otilia Marina Briozzo
+⚠ No se pudo marcar en hoja BASE: DNI 20281522.0 no encontrado
+✔ Subido: DNI 20281522.0 - Apellido y Nombre: Maria Jose Garrido
+⚠ No se pudo marcar en hoja BASE: DNI 20281680.0 no encontrado
+✔ Subido: DNI 20281680.0 - Apellido y Nombre: Ricardo Liberali
+⚠ No se pudo marcar en hoja BASE: DNI 20281687.0 no encontrado
+✔ Subido: DNI 20281687.0 - Apellido y Nombre: Jorge Carlos Gutierrez
+⚠ No se pudo marcar en hoja BASE: DNI 20281696.0 no encontrado
+✔ Subido: DNI 20281696.0 - Apellido y Nombre: Alejandra Arguello
+⚠ No se pudo marcar en hoja BASE: DNI 20290123.0 no encontrado
+✔ Subido: DNI 20290123.0 - Apellido y Nombre: Estela Maris Morales
+⚠ No se pudo marcar en hoja BASE: DNI 20341934.0 no encontrado
+✔ Subido: DNI 20341934.0 - Apellido y Nombre: Patricia Sandra Araya
+⚠ No se pudo marcar en hoja BASE: DNI 20342061.0 no encontrado
+✔ Subido: DNI 20342061.0 - Apellido y Nombre: Esther Rach
+⚠ No se pudo marcar en hoja BASE: DNI 20343083.0 no encontrado
+✔ Subido: DNI 20343083.0 - Apellido y Nombre: Ismael Osvaldo Morici
+⚠ No se pudo marcar en hoja BASE: DNI 20345439.0 no encontrado
+✔ Subido: DNI 20345439.0 - Apellido y Nombre: Maria Alcaraz
+⚠ No se pudo marcar en hoja BASE: DNI 20345785.0 no encontrado
+✔ Subido: DNI 20345785.0 - Apellido y Nombre: Monica Edith Virgolini
+⚠ No se pudo marcar en hoja BASE: DNI 20372893.0 no encontrado
+✔ Subido: DNI 20372893.0 - Apellido y Nombre: Damian Hernan Carrizo
+⚠ No se pudo marcar en hoja BASE: DNI 20375604923.0 no encontrado
+✔ Subido: DNI 20375604923.0 - Apellido y Nombre: Jair Emiliano Pauber
+⚠ No se pudo marcar en hoja BASE: DNI 203756730.0 no encontrado
+✔ Subido: DNI 203756730.0 - Apellido y Nombre: Silvia Caseres
+⚠ No se pudo marcar en hoja BASE: DNI 20484320.0 no encontrado
+✔ Subido: DNI 20484320.0 - Apellido y Nombre: Eduardo Festa
+⚠ No se pudo marcar en hoja BASE: DNI 20585204.0 no encontrado
+✔ Subido: DNI 20585204.0 - Apellido y Nombre: Andrea B Dos Santos
+⚠ No se pudo marcar en hoja BASE: DNI 20585224.0 no encontrado
+✔ Subido: DNI 20585224.0 - Apellido y Nombre: Marcelo Daniel Carrizo
+⚠ No se pudo marcar en hoja BASE: DNI 20585231.0 no encontrado
+✔ Subido: DNI 20585231.0 - Apellido y Nombre: Ariel Antonio Fernandez
+⚠ No se pudo marcar en hoja BASE: DNI 20585260.0 no encontrado
+✔ Subido: DNI 20585260.0 - Apellido y Nombre: Jorge Diaz
+⚠ No se pudo marcar en hoja BASE: DNI 20585263.0 no encontrado
+✔ Subido: DNI 20585263.0 - Apellido y Nombre: Ariel Elias Nunez
+⚠ No se pudo marcar en hoja BASE: DNI 20585384.0 no encontrado
+✔ Subido: DNI 20585384.0 - Apellido y Nombre: Juan Ramon Deandrea
+⚠ No se pudo marcar en hoja BASE: DNI 20585385.0 no encontrado
+✔ Subido: DNI 20585385.0 - Apellido y Nombre: Karina Noemi Coronel
+⚠ No se pudo marcar en hoja BASE: DNI 20585386.0 no encontrado
+✔ Subido: DNI 20585386.0 - Apellido y Nombre: Angela Maria Mendez
+⚠ No se pudo marcar en hoja BASE: DNI 20585389.0 no encontrado
+✔ Subido: DNI 20585389.0 - Apellido y Nombre: Ramon Dante Leonardo Canade
+⚠ No se pudo marcar en hoja BASE: DNI 20585394.0 no encontrado
+✔ Subido: DNI 20585394.0 - Apellido y Nombre: Mariana Rougier
+⚠ No se pudo marcar en hoja BASE: DNI 20585395.0 no encontrado
+✔ Subido: DNI 20585395.0 - Apellido y Nombre: Jorge Osvaldo Lopez
+⚠ No se pudo marcar en hoja BASE: DNI 20585407.0 no encontrado
+✔ Subido: DNI 20585407.0 - Apellido y Nombre: Silvia Graciela Eeren
+⚠ No se pudo marcar en hoja BASE: DNI 20585427.0 no encontrado
+✔ Subido: DNI 20585427.0 - Apellido y Nombre: Maria Cristina Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 20585435.0 no encontrado
+✔ Subido: DNI 20585435.0 - Apellido y Nombre: Daniel Montenegro
+⚠ No se pudo marcar en hoja BASE: DNI 20585469.0 no encontrado
+✔ Subido: DNI 20585469.0 - Apellido y Nombre: Daniel Oscar Felker
+⚠ No se pudo marcar en hoja BASE: DNI 20585476.0 no encontrado
+✔ Subido: DNI 20585476.0 - Apellido y Nombre: Karina Diana Maiz
+⚠ No se pudo marcar en hoja BASE: DNI 20585478.0 no encontrado
+✔ Subido: DNI 20585478.0 - Apellido y Nombre: Guillermo Correa
+⚠ No se pudo marcar en hoja BASE: DNI 20585482.0 no encontrado
+✔ Subido: DNI 20585482.0 - Apellido y Nombre: Myriam Alejandra Cshroeder
+⚠ No se pudo marcar en hoja BASE: DNI 20585491.0 no encontrado
+✔ Subido: DNI 20585491.0 - Apellido y Nombre: Stella Maris Leguiza
+⚠ No se pudo marcar en hoja BASE: DNI 20585494.0 no encontrado
+✔ Subido: DNI 20585494.0 - Apellido y Nombre: Myriam Heis
+⚠ No se pudo marcar en hoja BASE: DNI 20585498.0 no encontrado
+✔ Subido: DNI 20585498.0 - Apellido y Nombre: Sandra Lilian Zaracho
+⚠ No se pudo marcar en hoja BASE: DNI 20585898.0 no encontrado
+✔ Subido: DNI 20585898.0 - Apellido y Nombre: Liliana Soraire
+⚠ No se pudo marcar en hoja BASE: DNI 20589822.0 no encontrado
+✔ Subido: DNI 20589822.0 - Apellido y Nombre: Rinda Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 20593508.0 no encontrado
+✔ Subido: DNI 20593508.0 - Apellido y Nombre: Patricia Liliana Aranda
+⚠ No se pudo marcar en hoja BASE: DNI 20594228.0 no encontrado
+✔ Subido: DNI 20594228.0 - Apellido y Nombre: Elisia Romero
+⚠ No se pudo marcar en hoja BASE: DNI 20597116.0 no encontrado
+✔ Subido: DNI 20597116.0 - Apellido y Nombre: Fabian Facundo Rougier
+⚠ No se pudo marcar en hoja BASE: DNI 20597549.0 no encontrado
+✔ Subido: DNI 20597549.0 - Apellido y Nombre: Maximiliano Goldschwartz
+⚠ No se pudo marcar en hoja BASE: DNI 20597863.0 no encontrado
+✔ Subido: DNI 20597863.0 - Apellido y Nombre: Juan Ramon Arevalo
+⚠ No se pudo marcar en hoja BASE: DNI 20598607.0 no encontrado
+✔ Subido: DNI 20598607.0 - Apellido y Nombre: Gonzalo Castilla
+⚠ No se pudo marcar en hoja BASE: DNI 20601016.0 no encontrado
+✔ Subido: DNI 20601016.0 - Apellido y Nombre: Maria Sandoval
+⚠ No se pudo marcar en hoja BASE: DNI 20601168.0 no encontrado
+✔ Subido: DNI 20601168.0 - Apellido y Nombre: Ernesto Reyes
+⚠ No se pudo marcar en hoja BASE: DNI 20603169.0 no encontrado
+✔ Subido: DNI 20603169.0 - Apellido y Nombre: Marcos Mindolacio
+⚠ No se pudo marcar en hoja BASE: DNI 20603812.0 no encontrado
+✔ Subido: DNI 20603812.0 - Apellido y Nombre: Gabriel Luque
+⚠ No se pudo marcar en hoja BASE: DNI 20604541.0 no encontrado
+✔ Subido: DNI 20604541.0 - Apellido y Nombre: Rolando Nazario Gongora
+⚠ No se pudo marcar en hoja BASE: DNI 2061202.0 no encontrado
+✔ Subido: DNI 2061202.0 - Apellido y Nombre: Nelida Carmen Simaldoni
+⚠ No se pudo marcar en hoja BASE: DNI 20620223.0 no encontrado
+✔ Subido: DNI 20620223.0 - Apellido y Nombre: Carolina Balatti
+⚠ No se pudo marcar en hoja BASE: DNI 20628022.0 no encontrado
+✔ Subido: DNI 20628022.0 - Apellido y Nombre: Adriana Silvina Leguiza
+⚠ No se pudo marcar en hoja BASE: DNI 20639024.0 no encontrado
+✔ Subido: DNI 20639024.0 - Apellido y Nombre: Susuna Beatriz Manis
+⚠ No se pudo marcar en hoja BASE: DNI 22110528.0 no encontrado
+✔ Subido: DNI 22110528.0 - Apellido y Nombre: Mariano Adolfo Lapadula
+⚠ No se pudo marcar en hoja BASE: DNI 22124302.0 no encontrado
+✔ Subido: DNI 22124302.0 - Apellido y Nombre: Karina Medina
+⚠ No se pudo marcar en hoja BASE: DNI 22130144.0 no encontrado
+✔ Subido: DNI 22130144.0 - Apellido y Nombre: Gaston Orlandini
+⚠ No se pudo marcar en hoja BASE: DNI 22134025.0 no encontrado
+✔ Subido: DNI 22134025.0 - Apellido y Nombre: Edith Fondati
+⚠ No se pudo marcar en hoja BASE: DNI 22144043.0 no encontrado
+✔ Subido: DNI 22144043.0 - Apellido y Nombre: Olga Beatriz Arias
+⚠ No se pudo marcar en hoja BASE: DNI 22152504.0 no encontrado
+✔ Subido: DNI 22152504.0 - Apellido y Nombre: Carlos Guerra
+⚠ No se pudo marcar en hoja BASE: DNI 22156025.0 no encontrado
+✔ Subido: DNI 22156025.0 - Apellido y Nombre: Carolina Barcia
+⚠ No se pudo marcar en hoja BASE: DNI 22173905.0 no encontrado
+✔ Subido: DNI 22173905.0 - Apellido y Nombre: Fabian Bernardo Horst
+⚠ No se pudo marcar en hoja BASE: DNI 22187205.0 no encontrado
+✔ Subido: DNI 22187205.0 - Apellido y Nombre: Daniel Ramon Malcorra
+⚠ No se pudo marcar en hoja BASE: DNI 22200023.0 no encontrado
+✔ Subido: DNI 22200023.0 - Apellido y Nombre: Ramiro Freudenthal
+⚠ No se pudo marcar en hoja BASE: DNI 22200173.0 no encontrado
+✔ Subido: DNI 22200173.0 - Apellido y Nombre: Javier Leopoldo Frydman
+⚠ No se pudo marcar en hoja BASE: DNI 22200221.0 no encontrado
+✔ Subido: DNI 22200221.0 - Apellido y Nombre: Maria Guadalupe Cortes
+⚠ No se pudo marcar en hoja BASE: DNI 22200352.0 no encontrado
+✔ Subido: DNI 22200352.0 - Apellido y Nombre: Sebastian Guerrero
+⚠ No se pudo marcar en hoja BASE: DNI 22201000.0 no encontrado
+✔ Subido: DNI 22201000.0 - Apellido y Nombre: Mariela Ferrando
+⚠ No se pudo marcar en hoja BASE: DNI 22201193.0 no encontrado
+✔ Subido: DNI 22201193.0 - Apellido y Nombre: Rodrigo Miceli
+⚠ No se pudo marcar en hoja BASE: DNI 22201289.0 no encontrado
+✔ Subido: DNI 22201289.0 - Apellido y Nombre: Sandra Robledo
+⚠ No se pudo marcar en hoja BASE: DNI 22201409.0 no encontrado
+✔ Subido: DNI 22201409.0 - Apellido y Nombre: Monica Pfeiferi
+⚠ No se pudo marcar en hoja BASE: DNI 22249055.0 no encontrado
+✔ Subido: DNI 22249055.0 - Apellido y Nombre: Monica Gabriela Isla
+⚠ No se pudo marcar en hoja BASE: DNI 22249056.0 no encontrado
+✔ Subido: DNI 22249056.0 - Apellido y Nombre: Norberto Diaz
+⚠ No se pudo marcar en hoja BASE: DNI 22249103.0 no encontrado
+✔ Subido: DNI 22249103.0 - Apellido y Nombre: Fernando Gabriel Belleggi
+⚠ No se pudo marcar en hoja BASE: DNI 22249304.0 no encontrado
+✔ Subido: DNI 22249304.0 - Apellido y Nombre: Marcelo Leonetti
+⚠ No se pudo marcar en hoja BASE: DNI 22250401.0 no encontrado
+✔ Subido: DNI 22250401.0 - Apellido y Nombre: Paola Andrea Copes
+⚠ No se pudo marcar en hoja BASE: DNI 22250429.0 no encontrado
+✔ Subido: DNI 22250429.0 - Apellido y Nombre: Pablo Buyo
+⚠ No se pudo marcar en hoja BASE: DNI 22250467.0 no encontrado
+✔ Subido: DNI 22250467.0 - Apellido y Nombre: Omar Oksinczuk
+⚠ No se pudo marcar en hoja BASE: DNI 22250471.0 no encontrado
+✔ Subido: DNI 22250471.0 - Apellido y Nombre: Mauro Sosa
+⚠ No se pudo marcar en hoja BASE: DNI 22260307.0 no encontrado
+✔ Subido: DNI 22260307.0 - Apellido y Nombre: Ramona Silvia Gallardo
+⚠ No se pudo marcar en hoja BASE: DNI 22269057.0 no encontrado
+✔ Subido: DNI 22269057.0 - Apellido y Nombre: Fedra Maya
+⚠ No se pudo marcar en hoja BASE: DNI 22278015.0 no encontrado
+✔ Subido: DNI 22278015.0 - Apellido y Nombre: Veronica Andrea Capello
+⚠ No se pudo marcar en hoja BASE: DNI 22302501.0 no encontrado
+✔ Subido: DNI 22302501.0 - Apellido y Nombre: Claudia Edith Rodriguez
+⚠ No se pudo marcar en hoja BASE: DNI 22302732.0 no encontrado
+✔ Subido: DNI 22302732.0 - Apellido y Nombre: Andrea Jorgelina Phatouros
+⚠ No se pudo marcar en hoja BASE: DNI 22303395.0 no encontrado
+✔ Subido: DNI 22303395.0 - Apellido y Nombre: Diego Carlos Giberti
+⚠ No se pudo marcar en hoja BASE: DNI 22310225.0 no encontrado
+✔ Subido: DNI 22310225.0 - Apellido y Nombre: Mariaj Jose Spatoco
+⚠ No se pudo marcar en hoja BASE: DNI 22405240.0 no encontrado
+✔ Subido: DNI 22405240.0 - Apellido y Nombre: Pablo Barrera
+⚠ No se pudo marcar en hoja BASE: DNI 22406341.0 no encontrado
+✔ Subido: DNI 22406341.0 - Apellido y Nombre: Maria Alejandra Britez
+⚠ No se pudo marcar en hoja BASE: DNI 17119105.0 no encontrado
+✔ Subido: DNI 17119105.0 - Apellido y Nombre: Juana Berardi
+⚠ No se pudo marcar en hoja BASE: DNI 17202916.0 no encontrado
+✔ Subido: DNI 17202916.0 - Apellido y Nombre: Claudia Alicia Torres
+⚠ No se pudo marcar en hoja BASE: DNI 17318011.0 no encontrado
+✔ Subido: DNI 17318011.0 - Apellido y Nombre: Luis Guillermo Hermoso
+⚠ No se pudo marcar en hoja BASE: DNI 17318031.0 no encontrado
+✔ Subido: DNI 17318031.0 - Apellido y Nombre: Nestor Eduardo Centurion
+⛔ Omitido (sin DNI): Fila 3716
+⚠ No se pudo marcar en hoja BASE: DNI 32636143.0 no encontrado
+✔ Subido: DNI 32636143.0 - Apellido y Nombre: Eduardo Basail
+⚠ No se pudo marcar en hoja BASE: DNI 28737095.0 no encontrado
+✔ Subido: DNI 28737095.0 - Apellido y Nombre: Andrea Venencia
+⚠ No se pudo marcar en hoja BASE: DNI 6546081.0 no encontrado
+✔ Subido: DNI 6546081.0 - Apellido y Nombre: Luis Echapresto
+⚠ No se pudo marcar en hoja BASE: DNI 95044263.0 no encontrado
+✔ Subido: DNI 95044263.0 - Apellido y Nombre: Lucia Rivas Valenzuela
+
+Total procesados: 3724
+ - Subidos: 298
+ - Duplicados: 0
+ - Ya marcados: 0
+ - Sin datos clave: 45

@@ -1,0 +1,7 @@
+=== SUBIR LOTE  2025-06-12_11-34-03 ===
+Total filas leídas ............. 215
+Subidas a FORMSSSSS ............ 0
+Omitidas (sin APOYA / marcadas)  214
+Duplicadas detectadas .......... 1
+Sin DNI y sin firma ............ 0
+

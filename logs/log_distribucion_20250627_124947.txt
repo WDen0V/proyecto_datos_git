@@ -1,0 +1,2 @@
+OPERADOR_DIEGO: se copiaron 300 filas (A33…A332)
+OPERADOR_ROSARIO: se copiaron 300 filas (A180…A479)
