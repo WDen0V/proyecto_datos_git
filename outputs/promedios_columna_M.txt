@@ -1,0 +1,7 @@
+Promedio de columna M por localidad:
+BELEN DE ESCOBAR: Promedio = 3.21 (Total registros válidos: 763)
+M. SAVIO: Promedio = 3.81 (Total registros válidos: 108)
+GARIN: Promedio = 3.39 (Total registros válidos: 305)
+I. MASCHWITZ: Promedio = 3.34 (Total registros válidos: 252)
+LOMA VERDE: Promedio = 3.22 (Total registros válidos: 86)
+MATHEU: Promedio = 3.26 (Total registros válidos: 106)

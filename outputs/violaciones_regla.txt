@@ -1,0 +1,3 @@
+violaciones de la regla:
+columna_b | columna_j | columna_l
+----------------------------------------

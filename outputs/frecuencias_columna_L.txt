@@ -1,4 +1,7 @@
-si: 4728
-no: 2573
-
-Tipos de resultado: 2
+Porcentaje de 'SI' y 'NO' por localidad (columna L):
+GARIN: SI=71.00%, NO=29.00% (Total: 1355)
+BELEN DE ESCOBAR: SI=70.79%, NO=29.21% (Total: 2876)
+I. MASCHWITZ: SI=61.81%, NO=38.19% (Total: 1118)
+MATHEU: SI=72.04%, NO=27.96% (Total: 515)
+LOMA VERDE: SI=67.20%, NO=32.80% (Total: 314)
+M. SAVIO: SI=71.59%, NO=28.41% (Total: 528)

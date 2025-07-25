@@ -491,3 +491,48 @@ Total filas eliminadas: 1
 2025-07-23 10:06:20 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
 2025-07-23 10:06:22 — === EJECUCIÓN REAL FINALIZADA ===
 Total filas eliminadas: 0
+2025-07-24 10:00:20 — file_cache is only supported with oauth2client<4.0.0
+2025-07-24 10:00:22 — OPERADOR_KAREN: 0 filas eliminadas
+2025-07-24 10:00:25 — OPERADOR_ANALIA: 0 filas eliminadas
+2025-07-24 10:00:28 — OPERADOR_BRISA: 0 filas eliminadas
+2025-07-24 10:00:31 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-07-24 10:00:33 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-07-24 10:00:36 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-07-24 10:00:39 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-07-24 10:00:42 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-07-24 10:00:45 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-07-24 10:00:48 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-07-24 10:00:51 — OPERADOR_INGRID: 0 filas eliminadas
+2025-07-24 10:00:54 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-07-24 10:00:56 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 0
+2025-07-25 11:29:22 — file_cache is only supported with oauth2client<4.0.0
+2025-07-25 11:29:24 — OPERADOR_ANALIA: 10 filas eliminadas
+2025-07-25 11:29:27 — OPERADOR_BRISA: 0 filas eliminadas
+2025-07-25 11:29:30 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-07-25 11:29:33 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-07-25 11:29:36 — OPERADOR_INGRID: 0 filas eliminadas
+2025-07-25 11:29:39 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-07-25 11:29:43 — OPERADOR_KAREN: 0 filas eliminadas
+2025-07-25 11:29:47 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-07-25 11:29:50 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-07-25 11:29:53 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-07-25 11:29:56 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-07-25 11:29:58 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-07-25 11:30:00 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 10
+2025-07-25 12:31:34 — file_cache is only supported with oauth2client<4.0.0
+2025-07-25 12:31:35 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-07-25 12:31:38 — OPERADOR_INGRID: 0 filas eliminadas
+2025-07-25 12:31:41 — OPERADOR_KAREN: 0 filas eliminadas
+2025-07-25 12:31:45 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-07-25 12:31:48 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-07-25 12:31:51 — OPERADOR_ANALIA: 0 filas eliminadas
+2025-07-25 12:31:54 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-07-25 12:31:57 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-07-25 12:32:01 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-07-25 12:32:04 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-07-25 12:32:08 — OPERADOR_BRISA: 0 filas eliminadas
+2025-07-25 12:32:11 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-07-25 12:32:13 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 0
