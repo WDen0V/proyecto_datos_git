@@ -1,0 +1,4 @@
+Start: 2025-07-30 13:43:25.151968
+Total filas (coincidencias) a procesar: 1
+[OPERADOR_VALEN_DEZORZI] Deleted 1 filas (bloques)
+End: 2025-07-30 13:43:26.399171

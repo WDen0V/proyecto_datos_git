@@ -1,0 +1,6 @@
+→ Autenticando con Google Sheets…
+→ Hoja «BASE» abierta.
+→ CSV cargado (2847 números).
+⚠️  Error: APIError: [400]: Invalid JSON payload received. Unknown name "valueInputOption": Cannot find field.
+Invalid JSON payload received. Unknown name "data": Cannot find field.
+

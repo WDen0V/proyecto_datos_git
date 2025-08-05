@@ -1,0 +1,4 @@
+Start: 2025-07-30 13:49:27.639855
+Total filas (coincidencias) a procesar: 899
+[OPERADOR_CARMEN] Deleted 899 filas (bloques)
+End: 2025-07-30 13:49:28.686338

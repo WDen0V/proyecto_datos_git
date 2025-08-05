@@ -1,0 +1,7 @@
+→ Autenticando con Google Sheets…
+→ Hoja «BASE» abierta.
+→ CSV cargado (2847 números).
+→ Celdas modificadas: 2839
+→ Coincidencias totales encontradas: 2847
+✓ Proceso completado.
+

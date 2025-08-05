@@ -1,7 +1,7 @@
 Porcentaje de 'SI' y 'NO' por localidad (columna L):
-GARIN: SI=71.00%, NO=29.00% (Total: 1355)
-BELEN DE ESCOBAR: SI=70.79%, NO=29.21% (Total: 2876)
-I. MASCHWITZ: SI=61.81%, NO=38.19% (Total: 1118)
-MATHEU: SI=72.04%, NO=27.96% (Total: 515)
-LOMA VERDE: SI=67.20%, NO=32.80% (Total: 314)
-M. SAVIO: SI=71.59%, NO=28.41% (Total: 528)
+MATHEU: SI=68.63%, NO=31.37% (Total: 797)
+BELEN DE ESCOBAR: SI=70.63%, NO=29.37% (Total: 3000)
+LOMA VERDE: SI=66.17%, NO=33.83% (Total: 337)
+GARIN: SI=70.63%, NO=29.37% (Total: 1430)
+M. SAVIO: SI=70.64%, NO=29.36% (Total: 562)
+I. MASCHWITZ: SI=61.92%, NO=38.08% (Total: 1166)

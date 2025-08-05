@@ -536,3 +536,63 @@ Total filas eliminadas: 10
 2025-07-25 12:32:11 — OPERADOR_JOAQUIN: 0 filas eliminadas
 2025-07-25 12:32:13 — === EJECUCIÓN REAL FINALIZADA ===
 Total filas eliminadas: 0
+2025-07-28 08:58:06 — file_cache is only supported with oauth2client<4.0.0
+2025-07-28 08:58:08 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-07-28 08:58:11 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-07-28 08:58:14 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-07-28 08:58:17 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-07-28 08:58:20 — OPERADOR_KAREN: 0 filas eliminadas
+2025-07-28 08:58:23 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-07-28 08:58:26 — OPERADOR_INGRID: 0 filas eliminadas
+2025-07-28 08:58:29 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-07-28 08:58:32 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-07-28 08:58:35 — OPERADOR_BRISA: 0 filas eliminadas
+2025-07-28 08:58:38 — OPERADOR_ANALIA: 0 filas eliminadas
+2025-07-28 08:58:41 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-07-28 08:58:43 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 0
+2025-07-29 14:36:37 — file_cache is only supported with oauth2client<4.0.0
+2025-07-29 14:36:38 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-07-29 14:36:41 — OPERADOR_INGRID: 0 filas eliminadas
+2025-07-29 14:36:44 — OPERADOR_KAREN: 0 filas eliminadas
+2025-07-29 14:36:47 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-07-29 14:36:50 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-07-29 14:36:53 — OPERADOR_BRISA: 0 filas eliminadas
+2025-07-29 14:36:56 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-07-29 14:36:58 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-07-29 14:37:02 — OPERADOR_ANALIA: 1 filas eliminadas
+2025-07-29 14:37:04 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-07-29 14:37:07 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-07-29 14:37:10 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-07-29 14:37:12 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 1
+2025-07-30 08:27:28 — file_cache is only supported with oauth2client<4.0.0
+2025-07-30 08:27:29 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-07-30 08:27:32 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-07-30 08:27:35 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-07-30 08:27:38 — OPERADOR_ANALIA: 0 filas eliminadas
+2025-07-30 08:27:41 — OPERADOR_BRISA: 0 filas eliminadas
+2025-07-30 08:27:44 — OPERADOR_INGRID: 0 filas eliminadas
+2025-07-30 08:27:47 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-07-30 08:27:50 — OPERADOR_KAREN: 0 filas eliminadas
+2025-07-30 08:27:53 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-07-30 08:27:55 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-07-30 08:27:58 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-07-30 08:28:01 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-07-30 08:28:03 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 0
+2025-08-01 15:42:10 — file_cache is only supported with oauth2client<4.0.0
+2025-08-01 15:42:11 — OPERADOR_JOAQUIN: 0 filas eliminadas
+2025-08-01 15:42:14 — OPERADOR_ANALIA: 0 filas eliminadas
+2025-08-01 15:42:18 — OPERADOR_CARMEN: 0 filas eliminadas
+2025-08-01 15:42:21 — OPERADOR_MARCOS: 0 filas eliminadas
+2025-08-01 15:42:24 — OPERADOR_VALEN_GOMEZ: 0 filas eliminadas
+2025-08-01 15:42:27 — OPERADOR_ROSARIO: 0 filas eliminadas
+2025-08-01 15:42:30 — OPERADOR_DIEGO: 0 filas eliminadas
+2025-08-01 15:42:33 — OPERADOR_KAREN: 0 filas eliminadas
+2025-08-01 15:42:37 — OPERADOR_BRISA: 0 filas eliminadas
+2025-08-01 15:42:40 — OPERADOR_SOFIA: 0 filas eliminadas
+2025-08-01 15:42:43 — OPERADOR_VALEN_DEZORZI: 0 filas eliminadas
+2025-08-01 15:42:46 — OPERADOR_INGRID: 0 filas eliminadas
+2025-08-01 15:42:48 — === EJECUCIÓN REAL FINALIZADA ===
+Total filas eliminadas: 0

@@ -1,0 +1,4 @@
+Start: 2025-07-30 10:48:09.768488
+[Piloto] Cleared N56049 val=40496723
+[OPERADOR_JOAQUIN] Cleared row content 2 val=40496723 (fallback)
+End:   2025-07-30 10:49:29.145966
